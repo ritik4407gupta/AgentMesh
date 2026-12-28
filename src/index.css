@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, monospace;
+  --color-slate-50: #f7f3ec;
+  --color-slate-100: #efe7da;
+  --color-slate-200: #e3d9ca;
+  --color-slate-300: #d3c7b4;
+  --color-slate-400: #a89d8e;
+  --color-slate-500: #7a7165;
+  --color-slate-600: #6f665b;
+  --color-slate-700: #554d43;
+  --color-slate-800: #3d372f;
+  --color-slate-900: #2a251f;
+  --color-slate-950: #1c1813;
+  --color-emerald-50: #eef4ea;
+  --color-emerald-100: #e3eddf;
+  --color-emerald-200: #c4d8bd;
+  --color-emerald-300: #9fbe98;
+  --color-emerald-400: #6f9a74;
+  --color-emerald-500: #4f8260;
+  --color-emerald-600: #3f6f50;
+  --color-emerald-700: #3f6f50;
+  --color-emerald-800: #2c5238;
+  --color-emerald-900: #24422e;
+  --color-emerald-950: #162a1d;
+  --color-red-50: #faeae6;
+  --color-red-100: #f6e0da;
+  --color-red-200: #ecc3b9;
+  --color-red-300: #dc9a8c;
+  --color-red-400: #c56a59;
+  --color-red-500: #b34d3d;
+  --color-red-600: #a63d2f;
+  --color-red-700: #94352a;
+  --color-red-800: #7d281e;
+  --color-red-900: #662119;
+  --color-red-950: #40140f;
+  --color-rose-50: #faeae6;
+  --color-rose-100: #f6e0da;
+  --color-rose-200: #ecc3b9;
+  --color-rose-300: #dc9a8c;
+  --color-rose-400: #c56a59;
+  --color-rose-500: #b34d3d;
+  --color-rose-600: #a63d2f;
+  --color-rose-700: #94352a;
+  --color-rose-800: #7d281e;
+  --color-rose-900: #662119;
+  --color-rose-950: #40140f;
+  --color-blue-50: #fbf0ea;
+  --color-blue-100: #f7e7de;
+  --color-blue-200: #f0d0bf;
+  --color-blue-300: #e3ac91;
+  --color-blue-400: #cc7d5b;
+  --color-blue-500: #b9623f;
+  --color-blue-600: #a94f2e;
+  --color-blue-700: #8c3f23;
+  --color-blue-800: #73341d;
+  --color-blue-900: #5c2a18;
+  --color-blue-950: #38190e;
+  --color-white: #fffdf9;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #f7f3ec;
+    color: #2a251f;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.mesh-edge-active {
+  animation: dashFlow 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mesh-edge-active {
+    animation: none;
+  }
+}
+
+/* Agora look: light serif headings, pill buttons, soft cards */
+h1, h2, h3, .font-display { font-weight: 450 !important; letter-spacing: -0.015em !important; }
+button.rounded-lg:not(nav button):not(.w-full):not(.flex-col),
+button.rounded-md:not(nav button):not(.w-full):not(.flex-col) { border-radius: 999px; }
+.rounded-xl { border-radius: 1.25rem; }
+:focus-visible { outline: 2px solid #a94f2e; outline-offset: 2px; }

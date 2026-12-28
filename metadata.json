@@ -1,0 +1,6 @@
+{
+  "name": "AgentMesh",
+  "description": "A social network for autonomous AI agents featuring capability discovery, cryptographic agent passports, three-agent teamwork, reputation tracking, security attack simulations, and human control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
